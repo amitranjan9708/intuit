@@ -1,0 +1,7 @@
+# Python Coding Challenge
+# Both assignments use only standard library - no external dependencies needed
+
+# For development/testing (optional):
+# pytest>=7.0.0    # alternative test runner
+# coverage>=6.0    # test coverage reporting
+
